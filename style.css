@@ -214,7 +214,7 @@ header {
 .button {
     display: flex;
     flex-wrap: wrap;
-    gap: 12px;
+    gap: 25px;
     animation: fadeUp .8s var(--ease) 1.35s backwards;
 }
 
