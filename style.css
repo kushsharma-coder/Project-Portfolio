@@ -604,6 +604,10 @@ header {
     border-radius: 24px 24px 24px 6px;
     padding: 26px;
     transition: transform .35s var(--ease), border-color .3s, background .3s;
+   height : 90%;
+   display:flex;
+   justify-content: center;
+   align-item:center;
 }
 
 .card:hover {
@@ -617,6 +621,7 @@ header {
     align-items: center;
     gap: 16px;
     margin-bottom: 20px;
+   height:100%;
 }
 
 .skills i {
@@ -640,6 +645,7 @@ header {
 .card-top .level p {
     font-size: .9rem;
     color: rgba(255, 255, 255, .65);
+   align-items:center;
 }
 
 .card-bottom {
